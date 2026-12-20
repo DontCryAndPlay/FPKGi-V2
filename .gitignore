@@ -1,0 +1,29 @@
+# build output
+/build/
+/eboot.bin
+*.pkg
+!/tests/hostsmoke/data/**/ac.pkg
+/pkg.gp4
+/sce_sys/param.sfo
+/lib/
+/.toolchain/
+/dist/
+
+# prebuilt modules copied from the toolchain by tools/ci/setup_toolchain.sh
+/sce_module/*.prx
+/sce_sys/about/right.sprx
+
+# host test output
+/tests/hostsmoke/out/
+/tests/hostsmoke/work/
+*.log
+
+# never commit secrets
+*.pem
+!/assets/misc/cacert.pem
+*.key
+.env*
+device.key
+
+__pycache__/
+*.pyc

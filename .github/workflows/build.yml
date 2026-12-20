@@ -1,0 +1,278 @@
+# Builds, tests and releases FPKGi V2.
+#
+# - job build, on every push to master and every pull request: toolchain, tests, package build (+ the package and its
+#     sha256 as a workflow artifact). It runs third-party code (toolchain, pip, docker images, build scripts), so it
+#     has read-only permissions and no secret.
+# - job release, on a push to master whose build.sh VERSION has no release yet: downloads that artifact, checks its
+#     sha256, signs the update manifest and creates the GitHub release v<VERSION> with
+#     FPKGi-V2_<VERSION>.pkg, FPKGi-V2_<VERSION>.pkg.sha256 and, if the signing secret exists, a signed manifest.json.
+#     It runs no build script and restores no cache: it only checks out tools/sign_update.sh and the two src/selfupdate.*
+#     files it reads. It waits for the reviewers of the "release" environment.
+#
+# Secret: UPDATE_SIGNING_KEY = PEM of the ECDSA P-256 private key whose public half is compiled into
+# src/selfupdate.cpp (see docs/SELF-UPDATE.md). Keep it as a secret of the "release" environment (Settings >
+# Environments), with a required reviewer, not as a repository secret. GITHUB_TOKEN is automatic.
+# Every third-party action is pinned by commit SHA (the tag is in the comment); to bump one, look the SHA up again.
+#
+# What the local setup has that a bare runner lacks (reproduced by tools/ci/setup_toolchain.sh and docker/):
+#   docker image uob-prx-builder:1      clang/lld 12 + make + cmake            docker/uob-prx-builder.Dockerfile
+#   docker images fpkgiv2-hostsmoke:1/2, fpkgiv2-dltest:1  g++, SDL2, mbedtls, libcurl, python3   docker/host-tests.Dockerfile
+#   the OpenOrbis toolchain + zlib/PolarSSL 1.3.9/curl/libjbc built into it, and the prebuilt .prx modules
+#   libssl1.1 on the host (PkgTool.Core, which build.sh runs on the host, refuses OpenSSL 3)
+name: Build and release
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    env:
+      OO_TC: ${{ github.workspace }}/.toolchain
+    outputs:
+      version: ${{ steps.ver.outputs.version }}
+      sha256: ${{ steps.files.outputs.sha256 }}
+      publish: ${{ steps.rel.outputs.publish }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Read and check the version
+        id: ver
+        run: |
+          version=$(sed -n 's/^VERSION="\([^"]*\)".*/\1/p' build.sh | head -n1)
+          content_id=$(sed -n 's/^CONTENT_ID="\([^"]*\)".*/\1/p' build.sh | head -n1)
+          self=$(sed -n 's/^#define SELF_VERSION "\([^"]*\)".*/\1/p' src/selfupdate.hpp | head -n1)
+          [[ "$version" =~ ^[0-9]{1,2}\.[0-9]{2}$ ]] || { echo "::error::VERSION in build.sh is '$version', expected NN.NN"; exit 1; }
+          [[ "$content_id" =~ ^[A-Z0-9]{6}-[A-Z0-9]{9}_00-[A-Z0-9]{16}$ ]] || { echo "::error::CONTENT_ID in build.sh is '$content_id'"; exit 1; }
+          if [ "$version" != "$self" ]; then
+            echo "::error::build.sh VERSION ($version) and src/selfupdate.hpp SELF_VERSION ($self) differ: the app would offer itself as an update"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "content_id=$content_id" >> "$GITHUB_OUTPUT"
+
+      - name: Restore the toolchain cache
+        id: tc-cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .toolchain
+          key: toolchain-${{ runner.os }}-${{ hashFiles('tools/ci/setup_toolchain.sh', 'tools/ci/polarssl-aesni.patch', 'docker/uob-prx-builder.Dockerfile') }}
+
+      - name: Prepare the toolchain (OpenOrbis + libraries + prebuilt modules)
+        run: tools/ci/setup_toolchain.sh
+
+      - name: Save the toolchain cache
+        if: steps.tc-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .toolchain
+          key: ${{ steps.tc-cache.outputs.cache-primary-key }}
+
+      # PkgTool.Core (a .NET 5-era binary) needs OpenSSL 1.1; Ubuntu 22.04 only ships 3 ("No usable version of libssl
+      # was found"). The same .deb the owner's machine has, pinned by SHA-256.
+      - name: Install OpenSSL 1.1 for PkgTool.Core
+        run: |
+          deb=libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/$deb" "https://security.ubuntu.com/ubuntu/pool/main/o/openssl/$deb"
+          echo "7cf39d70a639017d1dd7c8d36daa2258063608688e449fddf40ffdd46f992a78  $RUNNER_TEMP/$deb" | sha256sum -c -
+          sudo dpkg -i "$RUNNER_TEMP/$deb"
+
+      - name: Build the host-test docker images
+        run: docker/build-images.sh tests
+
+      # fonttools 4.65.0 is the newest release that supports the runner's Python 3.10. Pinned by hash: the cp310 wheel
+      # pip picks on this runner and the pure-Python wheel it falls back to elsewhere (both from PyPI, sha256).
+      - name: Translations check
+        run: |
+          cat > "$RUNNER_TEMP/requirements-fonttools.txt" <<'EOF'
+          fonttools==4.65.0 \
+              --hash=sha256:fb53892b570f7f1f0055e75fc4de32673e32f749c4c8a606b63d5c436650e634 \
+              --hash=sha256:3060b8c1fc2329fa20265b7c138614143ea7c1624e26c5c180c76aeb74deae6f
+          EOF
+          python3 -m pip install --quiet --require-hashes --only-binary=:all: --no-deps -r "$RUNNER_TEMP/requirements-fonttools.txt"
+          python3 tools/i18n_check.py --fonts
+
+      - name: Host tests
+        run: tests/run_tests.sh
+
+      - name: Build and validate the package
+        run: |
+          mkdir -p build
+          ./build.sh
+
+      - name: Collect the release files
+        id: files
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
+          CONTENT_ID: ${{ steps.ver.outputs.content_id }}
+        run: |
+          mkdir -p dist
+          cp "$CONTENT_ID.pkg" "dist/FPKGi-V2_$VERSION.pkg"
+          (cd dist && sha256sum "FPKGi-V2_$VERSION.pkg" > "FPKGi-V2_$VERSION.pkg.sha256" && cat "FPKGi-V2_$VERSION.pkg.sha256")
+          echo "sha256=$(cut -d' ' -f1 "dist/FPKGi-V2_$VERSION.pkg.sha256")" >> "$GITHUB_OUTPUT"
+          ls -l dist
+
+      # Read-only lookup (the token has contents: read): it only decides whether the release job is needed, so a
+      # version that is already released does not ask the reviewers for an approval. The release job does not trust it
+      # beyond that: creating a release that exists fails.
+      - name: Is this version already released?
+        id: rel
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          if gh release view "v$VERSION" >/dev/null 2>&1; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Release v$VERSION already exists, nothing published. Raise VERSION in build.sh (and SELF_VERSION in src/selfupdate.hpp) to publish a new release."
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload the package as a workflow artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: FPKGi-V2_${{ steps.ver.outputs.version }}
+          path: dist/*
+          retention-days: 14
+
+      - name: Upload build logs on failure
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: build-logs
+          path: |
+            build/*.log
+            tests/hostsmoke/work/*.log
+          if-no-files-found: ignore
+          retention-days: 7
+
+  # Holds the signing key. Nothing from the build job runs here: the artifact is only data (checked below), the
+  # version and the public key come from a checkout of the pushed commit, and no cache is restored. The one script
+  # that runs is tools/sign_update.sh from that commit. The sha256 check catches a damaged or swapped artifact; it does
+  # not vouch for what the build job put in the package, that is what the reviewers of the environment are for.
+  release:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master' && needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    environment: release
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the signing script and the public key only
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          sparse-checkout: |
+            tools/sign_update.sh
+            src/selfupdate.cpp
+            src/selfupdate.hpp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Read the version
+        id: ver
+        env:
+          BUILT_VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          version=$(sed -n 's/^#define SELF_VERSION "\([^"]*\)".*/\1/p' src/selfupdate.hpp | head -n1)
+          [[ "$version" =~ ^[0-9]{1,2}\.[0-9]{2}$ ]] || { echo "::error::SELF_VERSION in src/selfupdate.hpp is '$version', expected NN.NN"; exit 1; }
+          [ "$version" = "$BUILT_VERSION" ] || { echo "::error::the build job reports version '$BUILT_VERSION', src/selfupdate.hpp has '$version'"; exit 1; }
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Download the package
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: FPKGi-V2_${{ steps.ver.outputs.version }}
+          path: dist
+
+      - name: Check the package against its sha256
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
+          BUILT_SHA256: ${{ needs.build.outputs.sha256 }}
+        run: |
+          pkg="FPKGi-V2_$VERSION.pkg"
+          shopt -s nullglob dotglob
+          files=(dist/*)
+          if [ "${#files[@]}" -ne 2 ] || [ ! -f "dist/$pkg" ] || [ -L "dist/$pkg" ] || [ ! -f "dist/$pkg.sha256" ] || [ -L "dist/$pkg.sha256" ]; then
+            echo "::error::the artifact must hold exactly $pkg and $pkg.sha256"
+            ls -la dist
+            exit 1
+          fi
+          cd dist
+          [[ "$BUILT_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo "::error::the build job reported no sha256"; exit 1; }
+          [ "$(cat "$pkg.sha256")" = "$(sha256sum "$pkg")" ] || { echo "::error::$pkg.sha256 does not match $pkg"; exit 1; }
+          [ "$(cut -d' ' -f1 "$pkg.sha256")" = "$BUILT_SHA256" ] || { echo "::error::$pkg is not the package the build job reported"; exit 1; }
+          sha256sum -c "$pkg.sha256"
+
+      - name: Sign the update manifest
+        env:
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+          VERSION: ${{ steps.ver.outputs.version }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$UPDATE_SIGNING_KEY" ]; then
+            echo "::warning::Secret UPDATE_SIGNING_KEY is not set: the release gets no manifest.json, installed copies will not see it as an update"
+            exit 0
+          fi
+          key="$RUNNER_TEMP/update_signing_key.pem"
+          trap 'rm -f "$key"' EXIT
+          (umask 077; printf '%s\n' "$UPDATE_SIGNING_KEY" > "$key")
+          pkg="dist/FPKGi-V2_$VERSION.pkg"
+          url="https://github.com/$REPO/releases/download/v$VERSION/FPKGi-V2_$VERSION.pkg"
+          notes="$(git log -1 --format=%s)"
+          tools/sign_update.sh "$pkg" "$VERSION" "$url" "$key" "$notes" > dist/manifest.json
+
+          # the signature must verify with the public key compiled into the app, or no console would accept it
+          awk '/kUpdatePublicKey =/ {f=1; next}
+               f { s=$0; sub(/^[^"]*"/, "", s); sub(/\\n";?[ \t]*$/, "", s); print s; if ($0 ~ /;[ \t]*$/) exit }' src/selfupdate.cpp > "$RUNNER_TEMP/pub.pem"
+          python3 -I -c 'import base64,json,sys; open(sys.argv[2],"wb").write(base64.b64decode(json.load(open(sys.argv[1]))["signature"]))' \
+              dist/manifest.json "$RUNNER_TEMP/sig.der"
+          sha=$(cut -d' ' -f1 "dist/FPKGi-V2_$VERSION.pkg.sha256"); size=$(stat -c %s "$pkg")
+          printf 'FPKGi-V2-update\n%s\n%s\n%s\n%s\n%s\n' "$VERSION" "$url" "$sha" "$size" "$notes" > "$RUNNER_TEMP/payload.txt"
+          openssl dgst -sha256 -verify "$RUNNER_TEMP/pub.pem" -signature "$RUNNER_TEMP/sig.der" "$RUNNER_TEMP/payload.txt" \
+              || { echo "::error::UPDATE_SIGNING_KEY does not match the public key in src/selfupdate.cpp"; exit 1; }
+          cat dist/manifest.json
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          {
+            echo "FPKGi V2 $VERSION for jailbroken PS4. Install the package and check it first:"
+            echo
+            echo '```'
+            echo "sha256sum -c FPKGi-V2_$VERSION.pkg.sha256"
+            echo '```'
+            echo
+            cat "dist/FPKGi-V2_$VERSION.pkg.sha256"
+          } > release-notes.md
+          gh release create "v$VERSION" dist/* \
+            --target "$GITHUB_SHA" \
+            --title "FPKGi V2 $VERSION" \
+            --notes-file release-notes.md \
+            --generate-notes

@@ -1,0 +1,26 @@
+--- a/library/x509_crt.c
++++ b/library/x509_crt.c
+@@ -1820,6 +1820,7 @@
+     int parent_flags = 0;
+     unsigned char hash[POLARSSL_MD_MAX_SIZE];
+     x509_crt *grandparent;
++    int trusted_flags;
+     const md_info_t *md_info;
+ 
+     if( x509_time_expired( &child->valid_to ) )
+@@ -1853,6 +1854,15 @@
+     *flags |= x509_crt_verifycrl(child, parent, ca_crl);
+ #endif
+ 
++    /* Stop at a trusted CA that signed the parent: servers send their root
++     * cross-signed by an older root that may no longer be trusted, and
++     * following the chain past a trust anchor would then fail. */
++    trusted_flags = 0;
++    if( x509_crt_verify_top( parent, trust_ca, ca_crl, path_cnt + 1,
++                             &trusted_flags, NULL, NULL ) == 0 &&
++        ( trusted_flags & BADCERT_NOT_TRUSTED ) == 0 )
++        grandparent = NULL;
++    else
+     /* Look for a grandparent upwards the chain */
+     for( grandparent = parent->next;
+          grandparent != NULL;

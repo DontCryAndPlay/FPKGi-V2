@@ -1,0 +1,14 @@
+diff --git a/polarssl-1.3.9/Makefile b/polarssl-1.3.9/Makefile
+index eb3d0bc..f07b44a 100644
+--- a/polarssl-1.3.9/Makefile
++++ b/polarssl-1.3.9/Makefile
+@@ -35,7 +35,8 @@ INCLUDE		:=	include
+ DATA		:=	data
+ LIBS		:=	 
+ 
+-CFLAGS      += -cc1 -triple x86_64-pc-freebsd-elf -munwind-tables -emit-obj -isysroot $(OO_PS4_TOOLCHAIN) -isystem $(OO_PS4_TOOLCHAIN)/include $(INCLUDES) -D_FILE_OFFSET_BITS=64 -Wall -W -Wdeclaration-after-statement
++# clang -cc1 does not predefine __GNUC__, which polarssl/aesni.h needs to enable AES-NI
++CFLAGS      += -cc1 -D__GNUC__=4 -triple x86_64-pc-freebsd-elf -munwind-tables -emit-obj -isysroot $(OO_PS4_TOOLCHAIN) -isystem $(OO_PS4_TOOLCHAIN)/include $(INCLUDES) -D_FILE_OFFSET_BITS=64 -Wall -W -Wdeclaration-after-statement
+ CXXFLAGS    += $(CFLAGS) -isystem $(OO_PS4_TOOLCHAIN)/include/c++/v1
+ 
+ 

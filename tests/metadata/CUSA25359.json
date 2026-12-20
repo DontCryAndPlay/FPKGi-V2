@@ -1,0 +1,68 @@
+{
+ "title_id": "CUSA25359",
+ "content_id": "EP4399-CUSA25359_00-FARMINGSIMULAT22",
+ "updated": "2026-12-18",
+ "wikidata": "Q106764192",
+ "genres": {
+  "en": [
+   "Simulation"
+  ],
+  "es": [
+   "Videojuego de simulación"
+  ],
+  "pt": [
+   "Jogo eletrônico de simulação"
+  ],
+  "pt-BR": [
+   "Jogo de simulação"
+  ],
+  "ja": [
+   "シミュレーションゲーム"
+  ]
+ },
+ "publisher": "Giants Software",
+ "developer": "Giants Software",
+ "release_date": "2021-11-22",
+ "age_rating": "PEGI 3",
+ "age_descriptors": [],
+ "star_rating": 4.1,
+ "rating_count": 2310,
+ "players": "1",
+ "features": {
+  "en": [
+   "Online play optional",
+   "Remote Play supported"
+  ]
+ },
+ "description": {
+  "en": "Farming Simulator 22 is a farming simulation video game developed and published by Giants Software.",
+  "es": "Farming Simulator 22 es un videojuego de simulación agrícola desarrollado y publicado por Giants Software.",
+  "pt": "Farming Simulator 22 é um jogo eletrônico de simulação agrícola desenvolvido pela Giants Software."
+ },
+ "description_source": {
+  "en": {
+   "source": "Wikipedia",
+   "title": "Farming Simulator 22",
+   "url": "https://en.wikipedia.org/wiki/Farming_Simulator_22",
+   "revision": 1380000001,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "es": {
+   "source": "Wikipedia",
+   "title": "Farming Simulator 22",
+   "url": "https://es.wikipedia.org/wiki/Farming_Simulator_22",
+   "revision": 160000002,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "pt": {
+   "source": "Wikipedia",
+   "title": "Farming Simulator 22",
+   "url": "https://pt.wikipedia.org/wiki/Farming_Simulator_22",
+   "revision": 68000003,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ }
+}

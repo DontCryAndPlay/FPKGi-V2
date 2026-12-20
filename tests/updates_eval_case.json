@@ -1,0 +1,94 @@
+{
+  "DATA": {
+    "https://portal.example.com/token/f/pkg/CUSA03455/Update/7.Days.To.Die_CUSA03455_v1.18_%5B5.05%5D_DUMPER.pkg": {
+      "title_id": "CUSA03455",
+      "region": "EUR",
+      "name": "[UPD v1.18] 7 Days to Die",
+      "version": "01.18",
+      "release": "12-14-2026",
+      "size": 1326186496,
+      "min_fw": "3.00",
+      "cover_url": "https://portal.example.com/token/cover/e924c748f8704d3d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/Update/Cities.Skylines.Update.v10.05-CUSA06407.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[UPD v10.05] Cities: Skylines",
+      "version": "10.05",
+      "release": "08-15-2017",
+      "size": 5462425600,
+      "min_fw": "7.50",
+      "cover_url": "https://portal.example.com/token/cover/6da8bdbc049dfba9.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/Update/Farming.Simulator.22_CUSA25359_v1.30_%5B11.00%5D_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[UPD v1.30] Farming Simulator 22",
+      "version": "01.30",
+      "release": "12-15-2026",
+      "size": 12769693696,
+      "min_fw": "9.50",
+      "cover_url": "https://portal.example.com/token/cover/2b69b883740470e8.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA23089/Update/House.Flipper.Update.v6.07-CUSA23089.pkg": {
+      "title_id": "CUSA23089",
+      "region": "EUR",
+      "name": "[UPD v6.07] House Flipper",
+      "version": "06.07",
+      "release": "02-25-2020",
+      "size": 8845983744,
+      "min_fw": "9.00",
+      "cover_url": "https://portal.example.com/token/cover/48b5e61e477af32e.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA05179/Update/Killing.Floor.2_CUSA05179_v1.78_%5B5.05%5D_DUMPER.pkg": {
+      "title_id": "CUSA05179",
+      "region": "EUR",
+      "name": "[UPD v1.78] Killing Floor 2",
+      "version": "01.78",
+      "release": "11-18-2016",
+      "size": 40677343232,
+      "min_fw": "4.00",
+      "cover_url": "https://portal.example.com/token/cover/14f6cbbcf167800b.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA39500/Update/%5BEXAMPLE.COM%5D-EP6444-CUSA39500_00-0659796813040180-A0101-V0100-Disconnected-GROUPX.pkg": {
+      "title_id": "CUSA39500",
+      "region": "EUR",
+      "name": "[UPD v1.01] ReadyOrNot",
+      "version": "01.01",
+      "release": "12-15-2026",
+      "size": 249954304,
+      "min_fw": "11.00",
+      "cover_url": "https://portal.example.com/token/cover/2ae3d39ea41fe403.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA39500/Update/%5BEXAMPLE.COM%5D-EP6444-CUSA39500_00-0659796813040180-A0101-V0100-Connected-GROUPX.pkg": {
+      "title_id": "CUSA39500",
+      "region": "EUR",
+      "name": "[UPD v1.01] ReadyOrNot",
+      "version": "01.01",
+      "release": "12-15-2026",
+      "size": 249954304,
+      "min_fw": "11.00",
+      "cover_url": "https://portal.example.com/token/cover/2ae3d39ea41fe403.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/Update/EP0006-CUSA09216_00-THESIMS400000000-A0240-V0100.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[UPD v2.40] The Sims 4",
+      "version": "02.40",
+      "release": "11-17-2017",
+      "size": 22208184320,
+      "min_fw": "9.50",
+      "cover_url": "https://portal.example.com/token/cover/75422c0fe1965c7c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA02636/Update/EP9000-CUSA02636_00-UNTILDAWN0000001-A0103-V0100.pkg": {
+      "title_id": "CUSA02636",
+      "region": "EUR",
+      "name": "[UPD v1.03] Until Dawn",
+      "version": "01.03",
+      "release": "08-26-2015",
+      "size": 9312796672,
+      "min_fw": "2.50",
+      "cover_url": "https://portal.example.com/token/cover/a4d10dd73ca5bada.png"
+    }
+  }
+}

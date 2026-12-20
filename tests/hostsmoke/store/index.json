@@ -1,0 +1,9 @@
+{"version": 1, "updated": "2026-12-18", "titles": {
+ "CUSA03455": {"genres": {"en": ["Action", "Horror"], "es": ["Acción", "Terror"]}, "rating": 3.9, "rating_count": 18011, "age_rating": "PEGI 18", "players": "1", "features": ["online", "coop"]},
+ "CUSA06407": {"genres": {"en": ["Simulation", "Strategy"], "es": ["Simulación", "Estrategia"]}, "rating": 4.4, "rating_count": 30520, "age_rating": "PEGI 3", "players": "1", "features": []},
+ "CUSA05179": {"genres": {"en": ["Action", "Shooter"], "es": ["Acción", "Disparos"]}, "rating": 4.32, "rating_count": 51309, "age_rating": "PEGI 18", "players": "1", "features": ["online", "coop"]},
+ "CUSA03952": {"genres": {"en": ["Adventure", "Action"], "es": ["Aventura", "Acción"]}, "rating": 4.1, "rating_count": 99120, "age_rating": "PEGI 7", "players": "1", "features": ["online", "coop", "vr"]},
+ "CUSA12398": {"genres": {"en": ["Adventure", "Horror"], "es": ["Aventura", "Terror"]}, "rating": 4.2, "rating_count": 22004, "age_rating": "PEGI 18", "players": "1", "features": ["online", "coop", "vr"]},
+ "CUSA09216": {"genres": {"en": ["Simulation"], "es": ["Simulación"]}, "rating": 3.8, "rating_count": 140211, "age_rating": "PEGI 12", "players": "1", "features": []},
+ "CUSA02636": {"genres": {"en": ["Adventure", "Horror"], "es": ["Aventura", "Terror"]}, "rating": 4.6, "rating_count": 88012, "age_rating": "PEGI 18", "players": "1"}
+}}

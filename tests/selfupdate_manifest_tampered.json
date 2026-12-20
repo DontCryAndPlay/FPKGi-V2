@@ -1,0 +1,8 @@
+{
+  "version": "9.99",
+  "pkg_url": "https://example.org/FPKGi-V2-2.01.pkg",
+  "sha256": "7b17084c719feca18e6a91a88a943757297bca56da53e8ad058df86bfdbb2fdb",
+  "size": 3963,
+  "notes": "test",
+  "signature": "MEQCIDx0kib7dzdxUpm1nV0ry/rIjfx/dNe+WklN1ZhFukHZAiADs0lSH2I+AyKb/ONMUnwPUIrUcqX8+WkUMuB95IvxaQ=="
+}

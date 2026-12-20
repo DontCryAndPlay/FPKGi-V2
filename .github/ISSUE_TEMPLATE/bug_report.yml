@@ -1,0 +1,74 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. A bug report without a log is very hard to fix, so please attach one:
+
+        1. Open FPKGi V2, go to **Settings** and turn on **Debug mode**.
+        2. Close the app and open it again, then repeat whatever went wrong.
+        3. Grab `/data/FPKGi/fpkgi-v2.log` over FTP (if it's large, an older part may be in `fpkgi-v2.old.log`).
+        4. Turn Debug mode off again when you're done, so the app stops writing the log.
+
+        Before attaching it, have a quick look: the log can contain your catalog and portal URLs. Remove anything you'd rather not share.
+  - type: input
+    id: version
+    attributes:
+      label: FPKGi V2 version
+      description: Shown next to the logo at the top of the screen.
+      placeholder: "2.00"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Console firmware and exploit/HEN
+      placeholder: "9.00, GoldHEN 2.4b18"
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Console model
+      placeholder: "PS4 Slim, PS4 Pro, original PS4 (CUH-xxxx if you know it)"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Games
+        2. Pick a title and press X
+        3. ...
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Downloads
+        - Installing
+        - Catalog / lists
+        - Details page, screenshots or trailers
+        - Self-update
+        - Settings
+        - Other
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag and drop fpkgi-v2.log here (or paste the relevant part).
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, the catalog you use (no private URLs), other homebrew running at the same time...

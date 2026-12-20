@@ -1,0 +1,239 @@
+{
+ "data": {
+  "productRetrieve": {
+   "__typename": "Product",
+   "concept": {
+    "__typename": "Concept",
+    "combinedLocalizedGenres": [
+     {
+      "__typename": "LocalizedGenreSubGenre",
+      "value": "Action"
+     },
+     {
+      "__typename": "LocalizedGenreSubGenre",
+      "value": "First Person Shooter"
+     },
+     {
+      "__typename": "LocalizedGenreSubGenre",
+      "value": "First Person Shooter"
+     }
+    ],
+    "descriptions": [
+     {
+      "__typename": "Description",
+      "type": "LONG",
+      "value": "In Killing Floor 2 players descend into continental Europe where the outbreak caused by Horzine Biotech’s failed experiment has quickly spread and gained unstoppable momentum, essentially paralyzing the European Union— Just one month after the conclusion of the events in the original Killing Floor, the specimen clones are everywhere and civilization is in disarray communications have failed, governments have collapsed, and military forces have been systematically eradicated. The people of Europe know survival and self-preservation too well and lucky survivors have gone into hiding. Not all have given up hope though... A group of civilians and mercenaries have banded together to combat the outbreak and established privately funded operation bases across Europe. Upon tracking specimen clone outbreaks, players will descend into zed-laden hot zones and exterminate them. PS4 Pro Enhanced<br/><br/>In-game purchases optional<br/><br/>1 player<br/>Network Players 2-12 - Full game requires PlayStation®Plus membership to access online multiplayer<br/>10GB minimum save size<br/>DUALSHOCK®4 Vibration Function<br/>HD Video Output 720p,1080p<br/><br/>Download of this product is subject to the PlayStation Network Terms of Service and our Software Usage Terms plus any specific additional conditions applying to this product. If you do not wish to accept these terms, do not download this product. See Terms of Service for more important information.<br/> One-time licence fee to download to multiple PS4 systems. Sign in to PlayStation Network is not required to use this on your primary PS4, but is required for use on other PS4 systems.<br/>See Health Warnings for important health information before using this product.<br/>Library programs ©Sony Interactive Entertainment Inc. exclusively licensed to Sony Interactive Entertainment Europe. Software Usage Terms apply, See eu.playstation.com/legal for full usage rights."
+     },
+     {
+      "__typename": "Description",
+      "type": "COMPATIBILITY_NOTICE",
+      "value": "PS Plus required for online play<br/>Supports up to 12 online players with PS Plus<br/>In-game purchases optional<br/>Online play optional<br/>1 players<br/>PS4 Pro Enhanced<br/>DUALSHOCK 4 vibration"
+     },
+     {
+      "__typename": "Description",
+      "type": "LEGAL",
+      "value": "Killing Floor ©2009-2016 by Tripwire Interactive. Killing Floor® is a registered trademark of Tripwire Interactive in the USA and other countries. All rights reserved. Unreal®Engine, Copyright 1998 – 2016, Epic Games, Inc. All rights reserved. Unreal®, Unreal® Engine, the circle-U logo and the Powered by Unreal® Engine logo are trade­marks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. All other trademarks, logos and copyrights are property of their respective owners. All rights reserved."
+     }
+    ],
+    "name": "Killing Floor 2",
+    "publisherName": "TRIPWIRE INTERACTIVE, LLC",
+    "releaseDate": {
+     "__typename": "ReleaseDate",
+     "type": "DAY_MONTH_YEAR",
+     "value": "2016-11-18T00:00:00Z"
+    }
+   },
+   "combinedLocalizedGenres": [
+    {
+     "__typename": "LocalizedGenreSubGenre",
+     "value": "Action"
+    },
+    {
+     "__typename": "LocalizedGenreSubGenre",
+     "value": "Action"
+    },
+    {
+     "__typename": "LocalizedGenreSubGenre",
+     "value": "First Person Shooter"
+    }
+   ],
+   "compatibilityNotices": [
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "NO_OF_PLAYERS",
+     "value": "1"
+    },
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "NO_OF_NETWORK_PLAYERS_PS_PLUS",
+     "value": "12"
+    },
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "DUALSHOCK4_VIBRATION",
+     "value": "true"
+    },
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "PS4_ENHANCED",
+     "value": "true"
+    },
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "ONLINE_PLAY_MODE",
+     "value": "OPTIONAL"
+    },
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "IN_GAME_PURCHASES",
+     "value": "OPTIONAL"
+    },
+    {
+     "__typename": "CompatibilityNotice",
+     "type": "PS_PLUS_REQUIRED",
+     "value": "true"
+    }
+   ],
+   "contentRating": {
+    "authority": "PEGI",
+    "description": "PEGI 18",
+    "descriptors": [
+     {
+      "__typename": "ProductContentRatingDescriptor",
+      "description": "In-Game Purchases",
+      "name": "PEGI_IN_GAME_PURCHASES"
+     },
+     {
+      "__typename": "ProductContentRatingDescriptor",
+      "description": "Language",
+      "name": "PEGI_LANGUAGE"
+     },
+     {
+      "__typename": "ProductContentRatingDescriptor",
+      "description": "Violence",
+      "name": "PEGI_VIOLENCE"
+     },
+     {
+      "__typename": "ProductContentRatingDescriptor",
+      "description": "In-Game Purchases (Includes Random Items)",
+      "name": "PEGI_IN_GAME_PURCHASES_INCLUDES_RANDOM_ITEMS"
+     }
+    ],
+    "interactiveElements": [],
+    "name": "PEGI_18"
+   },
+   "descriptions": [
+    {
+     "__typename": "Description",
+     "type": "LEGAL",
+     "value": "To play this game on PS5, your system may need to be updated to the latest system software. Although this game is playable on PS5, some features available on PS4 may be absent. See PlayStation.com/bc for more details."
+    },
+    {
+     "__typename": "Description",
+     "type": "LONG",
+     "value": "In Killing Floor 2 players descend into continental Europe where the outbreak caused by Horzine Biotech’s failed experiment has quickly spread and gained unstoppable momentum, essentially paralyzing the European Union— Just one month after the conclusion of the events in the original Killing Floor, the specimen clones are everywhere and civilization is in disarray communications have failed, governments have collapsed, and military forces have been systematically eradicated. The people of Europe know survival and self-preservation too well and lucky survivors have gone into hiding. Not all have given up hope though... A group of civilians and mercenaries have banded together to combat the outbreak and established privately funded operation bases across Europe. Upon tracking specimen clone outbreaks, players will descend into zed-laden hot zones and exterminate them. PS4 Pro Enhanced.<br/>"
+    },
+    {
+     "__typename": "Description",
+     "type": "COMPATIBILITY_NOTICE",
+     "value": "PS Plus required for online play<br/>Supports up to 12 online players with PS Plus<br/>In-game purchases optional<br/>Online play optional<br/>1 players<br/>PS4 Pro Enhanced<br/>DUALSHOCK 4 vibration"
+    },
+    {
+     "__typename": "Description",
+     "type": "LEGAL",
+     "value": "<br><br>Download of this product is subject to the PlayStation Terms of Service and our Software Usage Terms plus any specific additional conditions applying to this product. If you do not wish to accept these terms, do not download this product. See Terms of Service for more important information.<br>"
+    },
+    {
+     "__typename": "Description",
+     "type": "LEGAL",
+     "value": "<br>One-time licence fee to download to multiple PS4 systems. Sign in to PlayStation is not required to use this on your primary PS4, but is required for use on other PS4 systems.<br>"
+    },
+    {
+     "__typename": "Description",
+     "type": "LEGAL",
+     "value": "<br>See <a href=\"https://www.playstation.com/legal/health-warning/\">Health Warnings</a> for important health information before using this product.<br>"
+    },
+    {
+     "__typename": "Description",
+     "type": "LEGAL",
+     "value": "<br>Library programs ©Sony Interactive Entertainment Inc. exclusively licensed to Sony Interactive Entertainment Europe. Software Usage Terms apply, See eu.playstation.com/legal for full usage rights.<br>"
+    },
+    {
+     "__typename": "Description",
+     "type": "LEGAL",
+     "value": "<br/>Killing Floor ©2009-2016 by Tripwire Interactive. Killing Floor® is a registered trademark of Tripwire Interactive in the USA and other countries. All rights reserved. Unreal®Engine, Copyright 1998 – 2016, Epic Games, Inc. All rights reserved. Unreal®, Unreal® Engine, the circle-U logo and the Powered by Unreal® Engine logo are trade­marks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. All other trademarks, logos and copyrights are property of their respective owners. All rights reserved.Killing Floor 2<br/>"
+    }
+   ],
+   "id": "EP0114-CUSA05179_00-KFGAME0000000001",
+   "media": [
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "BACKGROUND",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/cdn/UP0115/CUSA02134_00/Qkl7UOlajVcXi8sZG88LPjr2HW4oS7zj.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/IbVg0NQaHHtxkDXGKRHpywu2.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/3ZvHjQzJR5j0uRg1AGJk0MH6.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/HT156PHhIBk2ziLbDPjlOXe5.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/1nMS5prvVTKO5rrJktBZU14Z.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/V4mQdnlvOyzeQ0L4gxu05pXx.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/6ll95A1WKkEPhONAlP5W0MS5.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/KNlynL9OBKk5oRB0Ckdui7dw.jpg"
+    },
+    {
+     "__typename": "Media",
+     "media": null,
+     "role": "SCREENSHOT",
+     "type": "IMAGE",
+     "url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2321/MHbhjz9gCG1gmpAGGgRNmfoS.jpg"
+    }
+   ],
+   "name": "Killing Floor 2",
+   "npTitleId": "CUSA05179_00",
+   "publisherName": "TRIPWIRE INTERACTIVE, LLC",
+   "releaseDate": "2016-11-18T00:00:00Z"
+  }
+ }
+}

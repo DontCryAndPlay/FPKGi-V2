@@ -1,0 +1,8 @@
+{
+  "version": "2.01",
+  "pkg_url": "https://example.org/FPKGi-V2-2.01.pkg",
+  "sha256": "7b17084c719feca18e6a91a88a943757297bca56da53e8ad058df86bfdbb2fdb",
+  "size": 3963,
+  "notes": "Arreglos:\n- teclado, \u00f1, \u20ac\n- \ud83d\ude00",
+  "signature": "MEYCIQDFeSAo0gAdrptFOxowChdqSP0ijEL5TNvoZ8FtUbWVWwIhAOuPhtDJaUlzJ5ylz9zI0vQ+pFRZuaurMrDfvN77E9Fz"
+}

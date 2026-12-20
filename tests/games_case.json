@@ -1,0 +1,104 @@
+{
+  "DATA": {
+    "https://portal.example.com/token/f/pkg/CUSA03455/Game/7.Days.To.Die_CUSA03455_v1.00_%5B5.05%5D_DUMPER.pkg": {
+      "title_id": "CUSA03455",
+      "region": "EUR",
+      "name": "7 Days To Die",
+      "version": "01.00",
+      "release": "12-14-2026",
+      "size": 1698693120,
+      "min_fw": "3.00",
+      "cover_url": "https://portal.example.com/token/cover/e924c748f8704d3d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/Game/Cities.Skylines.v.100-CUSA06407.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "Cities: Skylines",
+      "version": "01.00",
+      "release": "08-15-2017",
+      "size": 1165885440,
+      "min_fw": "4.50",
+      "cover_url": "https://portal.example.com/token/cover/5f43b9cbfc3124c2.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/Game/Farming.Simulator.22_CUSA25359_v1.00_%5B9.00%5D_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "Farming Simulator 22",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 7950757888,
+      "min_fw": "8.50",
+      "cover_url": "https://portal.example.com/token/cover/2b69b883740470e8.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA23089/Game/House.Flipper.v1.00-CUSA23089.pkg": {
+      "title_id": "CUSA23089",
+      "region": "EUR",
+      "name": "House Flipper",
+      "version": "01.00",
+      "release": "02-25-2020",
+      "size": 1614807040,
+      "min_fw": "6.50",
+      "cover_url": "https://portal.example.com/token/cover/f8ee207d3de8890e.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA05179/Game/Killing.Floor.2_CUSA05179_v1.00_%5B5.05%5D_DUMPER.pkg": {
+      "title_id": "CUSA05179",
+      "region": "EUR",
+      "name": "Killing Floor 2",
+      "version": "01.00",
+      "release": "11-18-2016",
+      "size": 10081927168,
+      "min_fw": "4.00",
+      "cover_url": "https://portal.example.com/token/cover/14f6cbbcf167800b.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA03952/Game/No.Mans.Sky_CUSA03952_v6.04_FULLGAME_%5B11.00%5D_DUMPER.pkg": {
+      "title_id": "CUSA03952",
+      "region": "EUR",
+      "name": "No Man's Sky",
+      "version": "01.00",
+      "release": "08-10-2016",
+      "size": 25518866432,
+      "min_fw": "11.00",
+      "cover_url": "https://portal.example.com/token/cover/67ea8422548f6248.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA39500/Game/EP6444-CUSA39500_00-0659796813040180-A0100-V0100-GROUPX.pkg": {
+      "title_id": "CUSA39500",
+      "region": "EUR",
+      "name": "ReadyOrNot",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 9209053184,
+      "min_fw": "11.00",
+      "cover_url": "https://portal.example.com/token/cover/2ae3d39ea41fe403.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA12398/Game/The.Forest_CUSA12398_v1.00_%5B6.72%5D_DUMPER.pkg": {
+      "title_id": "CUSA12398",
+      "region": "EUR",
+      "name": "The Forest",
+      "version": "01.00",
+      "release": "11-06-2018",
+      "size": 1736572928,
+      "min_fw": "5.50",
+      "cover_url": "https://portal.example.com/token/cover/df84901a2b246f99.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/Game/EP0006-CUSA09216_00-THESIMS400000000-A0100-V0100.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "The Sims 4",
+      "version": "01.00",
+      "release": "11-17-2017",
+      "size": 11101667328,
+      "min_fw": "4.70",
+      "cover_url": "https://portal.example.com/token/cover/569b9485a172a537.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA02636/Game/EP9000-CUSA02636_00-UNTILDAWN0000001-A0100-V0100.pkg": {
+      "title_id": "CUSA02636",
+      "region": "EUR",
+      "name": "Until Dawn",
+      "version": "01.00",
+      "release": "08-26-2015",
+      "size": 38394134528,
+      "min_fw": "2.50",
+      "cover_url": "https://portal.example.com/token/cover/a4d10dd73ca5bada.png"
+    }
+  }
+}

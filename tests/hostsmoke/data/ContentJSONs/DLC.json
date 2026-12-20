@@ -1,0 +1,884 @@
+{
+  "DATA": {
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_AGI.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] AGI Pack",
+      "version": "01.00",
+      "release": "05-24-2022",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/a4a26a9c36a644cc.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Antonio.Carraro.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Antonio Carraro Pack",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/62e5f03fbfe9703c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Case.IH.Farmall.Anniversary.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Case IH Farmall Anniversary Pack",
+      "version": "01.00",
+      "release": "11-10-2023",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/d04741ca4b421208.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CSCOASTTOCOASTEU-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] CCities: Skylines - Coast to Coast Radio",
+      "version": "01.00",
+      "release": "03-26-2020",
+      "size": 786432,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/ba363c431e4f8de0.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-PARKLIFEEU000001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] CITIES SKYLINES DLC PARKLIFE",
+      "version": "01.00",
+      "release": "03-28-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/da89ff220d947423.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-SNOWFALLEU000001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] CITIES SKYLINES DLC SNOWFALL",
+      "version": "01.00",
+      "release": "11-21-2017",
+      "size": 131072,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6da8bdbc049dfba9.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CAMPUSEU00000001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Campus",
+      "version": "01.00",
+      "release": "09-24-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/4859a6e1104f3857.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CAROLSCANDLESEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Carols, Candles and Candy",
+      "version": "01.00",
+      "release": "12-05-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/0cb5263ce029026c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-ARTDECOHITECHEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Content Creator Pack",
+      "version": "01.00",
+      "release": "03-13-2018",
+      "size": 131072,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6da8bdbc049dfba9.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-EUROPSUBURBIAEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Content Creator Pack: European Suburbia",
+      "version": "01.00",
+      "release": "01-31-2019",
+      "size": 655360,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/02acaea618f5e0db.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CSCCPMODERNJPEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Content Creator Pack: Modern Japan",
+      "version": "01.00",
+      "release": "03-26-2020",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/efbbaf9452b99778.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-UNICITYEU0000001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Content Creator Pack: University Life",
+      "version": "01.00",
+      "release": "09-24-2019",
+      "size": 786432,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9e56dbe0a6bd8d2b.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-RADIOSTATION3EU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Downtown Radio",
+      "version": "01.00",
+      "release": "06-18-2019",
+      "size": 589824,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/5e67960138850a45.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-RADIOSTATION5EU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Downtown Radio",
+      "version": "01.00",
+      "release": "11-08-2019",
+      "size": 589824,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/f45e882d940c6f85.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-GREENCITIESEU001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Green Cities",
+      "version": "01.00",
+      "release": "01-31-2019",
+      "size": 786432,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/e861003443a9803c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-INDUSTRIESEU0001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Industries",
+      "version": "01.00",
+      "release": "06-18-2019",
+      "size": 786432,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/cdc34d489f89509c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-MASSTRANSITEU001-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Mass Transit",
+      "version": "01.00",
+      "release": "08-09-2018",
+      "size": 262144,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/5f43b9cbfc3124c2.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-NATURALDISASTEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Natural Disasters",
+      "version": "01.00",
+      "release": "05-16-2018",
+      "size": 131072,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6da8bdbc049dfba9.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-PEARLSFRMEASTEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Pearls From The East",
+      "version": "01.00",
+      "release": "06-18-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/8e61d2ab83adbc4f.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-RADIOSTATION1EU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Radio Station Pack",
+      "version": "01.00",
+      "release": "05-21-2018",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/3ecec5812a46e039.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-RADIOSTATION2EU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Radio Station Pack 2",
+      "version": "01.00",
+      "release": "03-28-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/4198c2f7c000f9f7.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-RADIOSTATION4EU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Radio Station Pack 3",
+      "version": "01.00",
+      "release": "09-24-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/48b6688aaa6580f2.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CSSUNSETHARBOREU-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Cities: Skylines - Sunset Harbor",
+      "version": "01.00",
+      "release": "03-26-2020",
+      "size": 655360,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/f4ce151b36509eb5.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Claas.Saddle.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Claas Saddle Pack",
+      "version": "01.00",
+      "release": "11-22-2021",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/27855268074fedb7.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CSCCPBRIDGES00EU-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Content Creator Pack: Bridges e Piers",
+      "version": "01.00",
+      "release": "05-21-2021",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/caf8e9068b51b8da.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CCPMODERNCITYEU1-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Content Creator Pack: Modern City Center",
+      "version": "01.00",
+      "release": "11-08-2019",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/37c1942432e17d4f.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CSCCPTRAINS000EU-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Content Creator Pack: Train Stations",
+      "version": "01.00",
+      "release": "05-21-2021",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9321cd9e6de0cc31.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_ERO.Grapeliner_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] ERO Grapeliner",
+      "version": "01.00",
+      "release": "08-23-2022",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/4d4b3ed17123548d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Farm.Production.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Farm Production Pack",
+      "version": "01.00",
+      "release": "04-30-2024",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/2c2be5c8f1887330.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Fendt.900.Vario.Black.Beauty_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Fendt 900 Vario Black Beauty",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/bda0469278cee06f.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Forestry.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Forestry Pack",
+      "version": "01.00",
+      "release": "11-15-2022",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/bc2b59c0187a6182.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Goeweil_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Goeweil",
+      "version": "01.00",
+      "release": "03-21-2023",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/22572a82c4f2f308.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Hay.and.Forage.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Hay and Forage Pack",
+      "version": "01.00",
+      "release": "06-13-2023",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6abc9dbdc6130eca.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Horsch.AgroVation_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Horsch AgroVation",
+      "version": "01.00",
+      "release": "07-25-2023",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/17f327317ba728b4.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA23089/DLC/House.Flipper_CUSA23089_Farm_DUMPER.pkg": {
+      "title_id": "CUSA23089",
+      "region": "EUR",
+      "name": "[DLC] House Flipper - Farm",
+      "version": "01.00",
+      "release": "10-16-2023",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/118838c32f58346b.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA23089/DLC/House.Flipper_CUSA23089_Garden_DUMPER.pkg": {
+      "title_id": "CUSA23089",
+      "region": "EUR",
+      "name": "[DLC] House Flipper - Garden",
+      "version": "02.00",
+      "release": "03-18-2021",
+      "size": 404226048,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/4ada223c47549f9c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA23089/DLC/House.Flipper_CUSA23089_Luxury_DUMPER.pkg": {
+      "title_id": "CUSA23089",
+      "region": "EUR",
+      "name": "[DLC] House Flipper - Luxury",
+      "version": "01.00",
+      "release": "11-25-2022",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6688c6b5e0a23e68.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA23089/DLC/House.Flipper_CUSA23089_Pets_DUMPER.pkg": {
+      "title_id": "CUSA23089",
+      "region": "EUR",
+      "name": "[DLC] House Flipper - Pets",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/d902df5d0f8c63f4.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Kubota.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Kubota Pack",
+      "version": "01.00",
+      "release": "06-28-2022",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/5784d35795f0b075.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Mack.Trucks.Black.Anthem_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Mack Trucks Black Anthem",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/8d376b9d95abdad1.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Oxbo.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Oxbo Pack",
+      "version": "01.00",
+      "release": "09-19-2023",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/696a3b96c10adbb9.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Porsche.Diesel.Junior.108_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Porsche Diesel Junior 108",
+      "version": "01.00",
+      "release": "10-27-2022",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/428a3530ccc4d2e8.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Premium.Expansion_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Premium Expansion",
+      "version": "01.00",
+      "release": "11-14-2023",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/029d3547699ee84c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Pumps.N.Hoses_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Pumps N' Hoses",
+      "version": "01.00",
+      "release": "09-27-2022",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/4512f5270f4deac2.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CITIESRAILHAWKEU-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Rail Hawk Radio",
+      "version": "01.00",
+      "release": "05-21-2021",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/5f0633fed5e64d4d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA06407/DLC/EP4139-CUSA06407_00-CITIESSUNNYBREEU-A0000-V0100.pkg": {
+      "title_id": "CUSA06407",
+      "region": "EUR",
+      "name": "[DLC] Sunny Breeze Radio",
+      "version": "01.00",
+      "release": "05-21-2021",
+      "size": 720896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/8343f44f2617313f.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Backyard.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Backyard Stuff",
+      "version": "01.00",
+      "release": "05-22-2018",
+      "size": 183762944,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/d7e239f4a759e2f1.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Bowling.Night.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Bowling Night Stuff",
+      "version": "01.00",
+      "release": "03-12-2019",
+      "size": 202440704,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/ad9f1b836f90ab56.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Cats.and.Dogs.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Cats & Dogs",
+      "version": "01.00",
+      "release": "12-14-2026",
+      "size": 2059468800,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/0411af0062da2571.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.City.Living.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 City Living",
+      "version": "01.00",
+      "release": "11-14-2017",
+      "size": 2655191040,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/77016fb4fc90ea8f.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Cool.Kitchen.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Cool Kitchen Stuff",
+      "version": "01.00",
+      "release": "12-05-2017",
+      "size": 161873920,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/24a2dbf30eeef836.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Dine.Out.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Dine Out",
+      "version": "01.00",
+      "release": "01-09-2018",
+      "size": 475267072,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/7790707325cdf007.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Discover.University.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Discover University",
+      "version": "01.00",
+      "release": "12-17-2019",
+      "size": 1640628224,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/434547f738e510a2.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Eco.Lifestyle.Expansion.Pack.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Eco Lifestyle Expansion Pack",
+      "version": "01.00",
+      "release": "06-05-2020",
+      "size": 1514340352,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/3ed98581097a7a0c.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Fitness.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Fitness Stuff",
+      "version": "01.00",
+      "release": "03-12-2019",
+      "size": 163577856,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/90d158a012bd6058.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Get.Famous.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Get Famous",
+      "version": "01.00",
+      "release": "02-12-2019",
+      "size": 2677211136,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/26c7eb8067508d94.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Get.to.Work.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Get to Work",
+      "version": "01.00",
+      "release": "03-20-2018",
+      "size": 1717764096,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9d7784f4f117f272.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Get.Together.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Get Together",
+      "version": "01.00",
+      "release": "09-11-2018",
+      "size": 1765277696,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/877af95d3f803af0.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Island.Living.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Island Living",
+      "version": "01.00",
+      "release": "07-16-2019",
+      "size": 1468989440,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/fca87d82da67973d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Jungle.Adventure.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Jungle Adventure",
+      "version": "01.00",
+      "release": "12-04-2018",
+      "size": 956104704,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/8fa4f7846eb13b91.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Kids.Room.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Kids Room Stuff",
+      "version": "01.00",
+      "release": "06-19-2018",
+      "size": 161611776,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/fb3d28fd12f5cce9.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Laundry.Day.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Laundry Day Stuff",
+      "version": "01.00",
+      "release": "08-14-2018",
+      "size": 161873920,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/bc2d932b31501540.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Luxury.Party.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Luxury Party Stuff",
+      "version": "01.00",
+      "release": "12-05-2017",
+      "size": 127336448,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/61d083381987f400.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Moschino.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Moschino Stuff",
+      "version": "01.00",
+      "release": "09-03-2019",
+      "size": 136904704,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9d7f9a340572f2c4.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Movie.Hangout.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Movie Hangout Stuff",
+      "version": "01.00",
+      "release": "02-19-2019",
+      "size": 238878720,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/224087446db5805b.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.My.First.Pet.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 My First Pet Stuff",
+      "version": "01.00",
+      "release": "03-31-2020",
+      "size": 172163072,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/c046ef9483775004.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Nifty.Knitting.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Nifty Knitting",
+      "version": "01.00",
+      "release": "07-28-2020",
+      "size": 263323648,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/52a5dcff44ac7d1a.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Outdoor.Retreat.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Outdoor Retreat",
+      "version": "01.00",
+      "release": "12-04-2018",
+      "size": 698023936,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/a9a021349f1b0e03.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Paranormal.Stuff.Pack.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Paranormal Stuff Pack",
+      "version": "01.00",
+      "release": "01-26-2021",
+      "size": 243990528,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/0c6b1f4d0764d8ac.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Parenthood.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Parenthood",
+      "version": "01.00",
+      "release": "06-19-2018",
+      "size": 472973312,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6014b0a3e66c9552.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Perfect.Patio.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Perfect Patio Stuff",
+      "version": "01.00",
+      "release": "11-17-2017",
+      "size": 102760448,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/70454c5395539a8e.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Realm.of.Magic.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Realm of Magic",
+      "version": "01.00",
+      "release": "10-15-2019",
+      "size": 930480128,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9c666ce824a6f81e.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Romantic.Garden.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Romantic Garden Stuff",
+      "version": "01.00",
+      "release": "02-06-2018",
+      "size": 218759168,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/25d90f0aa567784d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Seasons.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Seasons",
+      "version": "01.00",
+      "release": "11-13-2018",
+      "size": 1431306240,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/061098d5001cfdb4.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Snowy.Escape.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Snowy Escape",
+      "version": "01.00",
+      "release": "11-13-2020",
+      "size": 1622736896,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/004c43edd9decdbe.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Spa.Day.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Spa Day",
+      "version": "01.00",
+      "release": "04-18-2019",
+      "size": 543817728,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/305f660480426851.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Spooky.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Spooky Stuff",
+      "version": "01.00",
+      "release": "10-02-2018",
+      "size": 179437568,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/fdd4063b322be463.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Star.Wars.Journey.to.Batuu.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Star Wars : Journey to Batuu",
+      "version": "01.00",
+      "release": "09-08-2020",
+      "size": 1464664064,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/eb1767916b69ee8d.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.StrangerVille.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 StrangerVille",
+      "version": "01.00",
+      "release": "05-14-2019",
+      "size": 708116480,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9bf0067dd4bbbb20.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Tiny.Living.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Tiny Living",
+      "version": "01.00",
+      "release": "02-04-2020",
+      "size": 223936512,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/47e13d1afffcd2c2.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Toddler.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Toddler Stuff",
+      "version": "01.00",
+      "release": "05-22-2018",
+      "size": 167510016,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/a37b05128a47f5b8.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Vampires.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Vampires",
+      "version": "01.00",
+      "release": "11-14-2017",
+      "size": 718405632,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/b19472cf9a4e4830.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA09216/DLC/The.Sims.4.Vintage.Glamour.Stuff.DLC.PS4-GROUP.pkg": {
+      "title_id": "CUSA09216",
+      "region": "EUR",
+      "name": "[DLC] The Sims 4 Vintage Glamour Stuff",
+      "version": "01.00",
+      "release": "11-14-2017",
+      "size": 174850048,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/895616e21fcb4ce4.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA02636/DLC/EP9000-CUSA02636_00-UDAWNDLC00000001-A0000-V0100.pkg": {
+      "title_id": "CUSA02636",
+      "region": "EUR",
+      "name": "[DLC] Until Dawn DLC",
+      "version": "01.00",
+      "release": "12-14-2026",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/a4d10dd73ca5bada.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Vermeer.Pack_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Vermeer Pack",
+      "version": "01.00",
+      "release": "08-23-2022",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/9f822c4f6416c014.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Volvo.LM.845_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Volvo LM 845",
+      "version": "01.00",
+      "release": "12-06-2022",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/c0dc88474092b3ef.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Volvo.T.425.Krabat_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Volvo T 425 Krabat",
+      "version": "01.00",
+      "release": "11-15-2022",
+      "size": 1572864,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/6f00adaf07abfd86.png"
+    },
+    "https://portal.example.com/token/f/pkg/CUSA25359/DLC/Farming.Simulator.22_CUSA25359_Zetor.25.K_DUMPER.pkg": {
+      "title_id": "CUSA25359",
+      "region": "EUR",
+      "name": "[DLC] Zetor 25 K",
+      "version": "01.00",
+      "release": "12-15-2026",
+      "size": 1048576,
+      "min_fw": null,
+      "cover_url": "https://portal.example.com/token/cover/ec1112f3ec5e8c44.png"
+    }
+  }
+}
